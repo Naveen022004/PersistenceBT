@@ -82,6 +82,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     needs: build-and-test
+    env:
+      # GitHub-hosted runners may not expose KVM; explicitly allow the emulator's TCG fallback.
+      ANDROID_I_WANT_MY_TCG: "yes"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
