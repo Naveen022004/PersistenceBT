@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PersistanceBT"
+rootProject.name = "PersistenceBT"
 include(":app")
  
