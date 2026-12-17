@@ -60,7 +60,7 @@ The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
 ./gradlew connectedDebugAndroidTest
 ```
 
-The last command requires a running Android emulator or connected device. GitHub Actions runs the build, unit tests, lint, release packaging, and Compose UI tests on an emulator.
+The last command requires a running Android emulator or connected device. GitHub Actions runs the debug and release builds, JVM unit tests, lint, and compiles the Compose UI test APK. Run the instrumented UI tests locally on an emulator or connected device with the final command.
 
 ## Project structure
 
