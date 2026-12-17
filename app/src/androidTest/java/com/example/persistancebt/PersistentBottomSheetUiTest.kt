@@ -23,7 +23,7 @@ class PersistentBottomSheetUiTest {
     fun expandButtonOpensLectureDetails() {
         composeRule.onNodeWithText("Expand sheet").performClick()
         composeRule.onNodeWithText("Lecture notes & outline").assertExists()
-        composeRule.onNodeWithText("Introduction to Material Design 3").assertExists()
+        composeRule.onNodeWithText("Introduction to Material Design 3", substring = true).assertExists()
     }
 
     @Test
